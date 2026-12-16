@@ -1,0 +1,22 @@
+# PyCharm / IDE
+.idea/
+*.iml
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# 虚拟环境
+.python-version
+
+# 日志
+*.log
+
+# 环境变量
+.env
