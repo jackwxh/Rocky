@@ -16,5 +16,6 @@ if __name__ == '__main__':
     print(123)
     print(234)
     print(345)
+    print(567)
 
 # 访问 https://www.jetbrains.com/help/pycharm/ 获取 PyCharm 帮助
