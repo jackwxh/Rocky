@@ -18,4 +18,3 @@ if __name__ == '__main__':
     print(345)
     print(567890)
 
-# 访问 https://www.jetbrains.com/help/pycharm/ 获取 PyCharm 帮助
